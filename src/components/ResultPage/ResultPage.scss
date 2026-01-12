@@ -1,0 +1,140 @@
+@use  "../../styles/variables" as *;
+
+.result-screen {
+  background-color: $color-white;
+  padding: 20px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .header-section {
+    text-align: center;
+    max-width: 600px;
+    margin-bottom: 20px;
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: $color-gray-dark;
+      line-height: 1.6;
+      font-size: 1.1rem;
+    }
+  }
+
+  .shoes-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    .shoe-item {
+      .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 25px;
+        font-weight: 400;
+      }
+
+      .shoe-card {
+        background-color: $color-gray-light;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        text-align: center;
+
+        img {
+          max-width: 100%;
+          height: auto;
+          margin-bottom: 30px;
+          transition: $transition-default;
+
+          &:hover {
+            transform: scale(1.05);
+          }
+        }
+
+        .shoe-info {
+          h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+          }
+
+          .description {
+            color: $color-gray-dark;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            max-width: 400px;
+          }
+
+          .price-line {
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+            color: #333;
+          }
+
+          .shop-button {
+            display: inline-block;
+            background-color: $color-button-shop;
+            color: $color-white;
+            border: none;
+            border-bottom: 2px solid $color-gray-dark;
+            padding: 12px 60px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-transform: capitalize;
+            text-decoration: none;
+            transition: opacity 0.2s;
+
+            &:hover {
+              opacity: 0.9;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .restart-quiz {
+    margin-top: 60px;
+    background: none;
+    border: none;
+    color: $color-gray-dark;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    text-decoration: underline;
+
+    span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border: 1px solid $color-gray-dark;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+
+    &:hover {
+      color: $color-black;
+    }
+  }
+
+}
+
+// Mobilde daha iyi görünmesi için küçük bir dokunuş
+@media (max-width: 768px) {
+  .result-screen {
+    .header-section h1 { font-size: 2rem; }
+    .shoe-card { padding: 20px 10px; }
+  }
+}

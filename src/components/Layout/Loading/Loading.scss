@@ -1,0 +1,26 @@
+@use '../../../styles/variables.scss' as *;
+
+.loader-screen {
+  position: absolute; 
+  top: 60px; 
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 60px);
+  background-color: $color-gray-dark;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .loader-content {
+    text-align: center;
+    
+    .loader-icon {
+      width: 60px;
+      margin-bottom: 20px;
+    }
+
+    .loading-text {
+      color: $color-white;
+    }
+  }
+}

@@ -1,0 +1,29 @@
+@use '../../../styles/variables.scss' as *;
+
+.loading {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px;
+  background-color: $color-gray-dark;
+  color: $color-white;
+  text-align: center;
+  gap: 18px;
+}
+
+.loading-restart {
+  background-color: $color-white;
+  color: $color-black;
+  border: none;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: $transition-default;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}

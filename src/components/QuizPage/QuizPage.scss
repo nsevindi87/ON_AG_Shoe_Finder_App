@@ -1,0 +1,76 @@
+@use "../../styles/variables" as *;
+
+.question-screen {
+  height: 100vh;
+  background-color: $color-gray-dark;
+  color: $color-white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 100px;
+  text-align: center;
+
+  .top-info {
+    margin-bottom: 80px;
+    
+    .quiz-tag {
+      font-size: 0.8rem;
+      letter-spacing: 4px;
+      margin-bottom: 10px;
+      opacity: 0.8;
+    }
+
+    .risk-free {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      opacity: 0.6;
+    }
+  }
+
+  .question-content {
+    width: 90%;
+    max-width: 800px;
+    animation: questionMoveRight 240ms ease-out;
+
+    .question-text {
+      font-size: 2.2rem;
+      font-weight: 400;
+      margin-bottom: 60px;
+      min-height: 4.4em;
+    }
+
+    .answer-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+
+      .option-button {
+        background: transparent;
+        border: 1px solid $color-white;
+        color: $color-white;
+        padding: 15px 60px;
+        font-size: 1rem;
+        cursor: pointer;
+        min-width: 200px;
+        transition: all 0.2s ease;
+
+        &:hover {
+          background-color: $color-white;
+          color: $color-gray-dark;
+        }
+      }
+    }
+  }
+}
+
+@keyframes questionMoveRight {
+  from {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
