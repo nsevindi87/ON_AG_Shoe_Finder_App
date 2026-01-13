@@ -1,4 +1,3 @@
-// ShoeContext.tsx
 import React, { createContext, useContext, useState } from 'react';
 import type { Answer, Shoe } from '../types/interfaces';
 import data from '../data/data.json';
@@ -44,7 +43,6 @@ export const ShoeProvider: React.FC<{ children: React.ReactNode }> = ({ children
             }, 2000);
         } else {
             setCurrentQuestionId(Number(answer.nextQuestion));
-            console.log('Navigating to question index:', answer.nextQuestion);
         }
     };
 
